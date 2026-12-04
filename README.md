@@ -5,12 +5,14 @@
 <p align="center">
   <a href="https://nbid666.com/products/upstream-1-43-1793527033647?utm_source=github&utm_medium=repo&utm_campaign=ng-region"><img src="assets/ng_buy.png" alt="尼日利亚 Apple ID ¥10.9 立即购买" height="64"></a>
   <br><br>
-  <a href="https://nbid666.com/categories/NG?utm_source=github&utm_medium=repo&utm_campaign=ng-region"><img src="assets/ng_all.png" alt="尼日利亚全部商品" height="64"></a>
+  <a href="https://nbid666.com/products?utm_source=github&utm_medium=repo&utm_campaign=ng-region"><img src="assets/ng_all.png" alt="尼日利亚全部商品" height="64"></a>
   <br><br>
   <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=ng-region"><img src="assets/ng_guide.png" alt="低价区攻略" height="64"></a>
 </p>
 
 <p align="center"><b>① 尼日利亚账号</b> ¥10.9 自动发货 ｜ <b>② 全部商品</b> 实时价格 ｜ <b>③ 低价区攻略</b> 转区/支付说明</p>
+
+<p align="center">按钮点不开？直接点文字：<a href="https://nbid666.com/products/upstream-1-43-1793527033647?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=ng-region">尼日利亚区商品</a> · <a href="https://nbid666.com/products?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=ng-region">全部商品</a> · <a href="https://nbid666.com/blog/apple-id-region-guide?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=ng-region">使用教程</a></p>
 
 > 2026-12-04 更新｜尼日利亚区是常见的低价区之一，问的人不少，但真正了解规则的不多。
 
