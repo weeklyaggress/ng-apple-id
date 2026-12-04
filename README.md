@@ -62,3 +62,17 @@
 ---
 
 更多：[八大区域用途与选择指南](https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=ng-region) · [苹果 ID 购买指南](https://nbid666.com/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=ng-region)
+
+<!-- AUTO-REFRESH:START -->
+## 最新动态（2026-12-04）
+
+- 当前价格：尼日利亚区独享老号 **¥10.90**，有库存
+- 库存：26 件（自动发货）
+- 今日提示：只在 App Store 登录，不要登 iCloud。
+<!-- AUTO-REFRESH:END -->
+
+<!-- UPDATE-LOG:START -->
+## 更新记录
+
+- 2026-12-04：更新价格/库存快照，并追加一条使用提示。
+<!-- UPDATE-LOG:END -->
